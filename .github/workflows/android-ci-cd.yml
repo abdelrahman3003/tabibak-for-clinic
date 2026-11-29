@@ -52,7 +52,7 @@ jobs:
         uses: r0adkll/upload-google-play@v1
         with:
           serviceAccountJsonPlainText: ${{ secrets.GOOGLE_PLAY_SERVICE_ACCOUNT }}
-          packageName: YOUR_PACKAGE_NAME
+          packageName: app.temsah.tabibak_for_clinic
           releaseFiles: build/app/outputs/bundle/release/app-release.aab
           tracks: production
           status: completed
